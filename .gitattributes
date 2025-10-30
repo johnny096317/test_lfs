@@ -1,0 +1,6 @@
+copyright/**/*.[jJ][pP][gG] filter=lfs diff=lfs merge=lfs -text
+copyright/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+copyright/**/*.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
+copyright/**/*.svg filter=lfs diff=lfs merge=lfs -text
+copyright/**/*.gif filter=lfs diff=lfs merge=lfs -text
+copyright/**/*.webp filter=lfs diff=lfs merge=lfs -text
